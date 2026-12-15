@@ -28,7 +28,7 @@
 
 #include <stdio.h>
 
-int main () {
+int main() {
     int a, b, c, d;
     int ab, cd;
 
@@ -36,11 +36,8 @@ int main () {
     ab = a * b;
     cd = c - d;
 
-    if (ab == cd) {
-    printf("True\n");
-    } else {
-    printf("False\n");
-    }
+    if (ab == cd)   printf("True");
+    else            printf("False");
 
     return 0;
 }

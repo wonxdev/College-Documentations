@@ -35,34 +35,35 @@
 
 #include <stdio.h>
 
-int main() {
-    int T, Q;
-    char results[101][1001];
-    char temp;
-    int L, R;
+int main () {
+    int CaseAmt, SwapAmt, ArrLength;
+    char ArrCase[100][1000];
 
-    scanf("%d", &T);
+    scanf("%d", &CaseAmt);
 
-    for (int a = 1; a <= T; a++) {
-        scanf("%d %s", &Q, results[a]);
+    if (CaseAmt < 1 || CaseAmt > 100) {
+        return 0;
+    }
 
-        for (int b = 1; b <= Q; b++) {
-            scanf("%d %d", &L, &R);
-            int left = L - 1;
-            int right = R - 1;
+    int i, j, k, l;
 
-            while (left < right) {
-                temp = results[a][left];
-                results[a][left] = results[a][right];
-                results[a][right] = temp;
-                left++;
-                right--;
-            }
+    for (i = 0; i < CaseAmt; i++) {
+        scanf("%d %s", &SwapAmt, ArrCase[i]);
+
+        for (j = 0; j < SwapAmt; j++) {
+            int Swap1, Swap2;
+            
+            scanf("%d %d", &Swap1, &Swap2);
+
+            char temp;
+            temp = ArrCase[i][Swap1-1];
+            ArrCase[i][Swap1-1] = ArrCase[i][Swap2-1];
+            ArrCase[i][Swap2-1] = temp;
         }
     }
 
-    for (int i = 1; i <= T; i++) {
-        printf("Case #%d: %s\n", i, results[i]);
+    for (i = 0; i < CaseAmt; i++) {
+        printf("Case #%d: %s\n", i+1, ArrCase[i]);
     }
 
     return 0;
