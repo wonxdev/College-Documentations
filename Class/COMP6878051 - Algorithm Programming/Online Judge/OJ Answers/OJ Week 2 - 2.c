@@ -37,3 +37,24 @@ int main() {
 
     return 0;
 }
+
+#include <stdio.h>
+
+int main() {
+    int AnswerArr[3];
+    int Digit1, Digit2, Total;
+
+    int i;
+    for (i = 0; i < 3; i++) {
+        Total = 0;
+        scanf("%d + %d =", &Digit1, &Digit2);
+        Total = Digit1 + Digit2;
+        AnswerArr[i] = Total;
+    }
+
+    for (i = 0; i < 3; i++) {
+        printf("%d\n", AnswerArr[i]);
+    }
+
+    return 0;
+}

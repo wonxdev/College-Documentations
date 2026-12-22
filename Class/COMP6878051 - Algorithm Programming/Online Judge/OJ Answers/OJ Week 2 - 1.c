@@ -27,19 +27,22 @@
 #include <stdio.h>
 
 int main() {
-    int a, b;
-    
-    // Process line 1
-    scanf("%d + %d =", &a, &b);
-    printf("%d\n", a + b);
-    
-    // Process line 2
-    scanf("%d + %d =", &a, &b);
-    printf("%d\n", a + b);
-    
-    // Process line 3
-    scanf("%d + %d =", &a, &b);
-    printf("%d\n", a + b);
+#include <stdio.h>
+
+int main() {
+    char CharA, CharB;
+
+    scanf("%c %c", &CharA, &CharB);
+
+    int IntA, IntB, Total;
+
+    IntA = CharA;
+    IntB = CharB;
+
+    Total = IntA * IntB;
+
+    printf("%d", Total);
 
     return 0;
+}
 }

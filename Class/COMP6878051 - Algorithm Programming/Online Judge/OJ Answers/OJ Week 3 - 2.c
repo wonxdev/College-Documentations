@@ -28,12 +28,24 @@
 
 #include <stdio.h>
 
-int main () {
-    int x, y, k;
+int main (){
+    int lower, higher, target;
+    int LowerToTarget, HigherToTarget;
 
-    scanf("%d %d %d", &x, &y, &k);
-    if (x <= y && (k-x == y-k))        printf("%d\n", k-x);
-    else printf("-1\n");
+    scanf("%d %d %d", &lower, &higher, &target);
+    
+    if (lower > target || higher < target) {
+        printf("-1");
+        return 0;
+    }
 
+    else {
+        LowerToTarget = target - lower;
+        HigherToTarget = higher - target;
+
+        if (LowerToTarget == HigherToTarget) {
+            printf("%d", LowerToTarget);
+        }
+    }
     return 0;
 }
